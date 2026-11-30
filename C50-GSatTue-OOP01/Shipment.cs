@@ -48,5 +48,26 @@ namespace C50_GSatTue_OOP01
             get { return DeliveryFee + ((decimal)Weight * 5); }
         }
     #endregion
+        #region Question 2 Overloading (Part 2 / 2):
+        public Shipment(string trackingCode)
+        {
+            _trackingCode = string.IsNullOrWhiteSpace(trackingCode) ? "UNKNOWN" : trackingCode;
+            _description = "Unknown";
+            _weight = 1;
+            _deliveryFee = 50;
+            Destination = new DeliveryAddress("Unknown", "Unknown", 0);
+        }
+        public Shipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination)
+        {
+            _trackingCode = string.IsNullOrWhiteSpace(trackingCode) ? "UNKNOWN" : trackingCode;
+            _description = "Unknown";
+            _weight = 1;
+            _deliveryFee = 50;
+            Destination = destination;
+            Description = description;
+            Weight = weight;
+            DeliveryFee = deliveryFee;
+        }
+        #endregion
     }
 }
