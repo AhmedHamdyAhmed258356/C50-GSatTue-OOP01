@@ -4,7 +4,7 @@ using System.Text;
 
 namespace C50_GSatTue_OOP01
 {
-# region Question 2 (Part 2 / 2):
+        # region Question 2 (Part 2 / 2):
     public struct Shipment
     {
         private string _trackingCode;
@@ -85,5 +85,6 @@ namespace C50_GSatTue_OOP01
             Console.WriteLine($"Estimated Cost: {EstimatedCost} EGP");
         }
         #endregion
+
     }
 }
